@@ -1,0 +1,89 @@
+{
+  "merchants": {
+    "DIGITALOCEAN": {
+      "category": "Cloud Infrastructure",
+      "type": "Business",
+      "keywords": ["digitalocean"]
+    },
+    "TAVILY": {
+      "category": "AI Tools",
+      "type": "Business",
+      "keywords": ["tavily"]
+    },
+    "CLAUDE": {
+      "category": "AI Tools",
+      "type": "Business",
+      "keywords": ["claude"]
+    },
+    "RENDER": {
+      "category": "Cloud Infrastructure",
+      "type": "Business",
+      "keywords": ["render.com", "render"]
+    },
+    "PSKOOL": {
+      "category": "Education",
+      "type": "Business",
+      "keywords": ["skool"]
+    },
+    "GOOGLE_GSUITE": {
+      "category": "Productivity",
+      "type": "Business",
+      "keywords": ["gsuite", "google workspace"]
+    },
+    "INSTANTLY": {
+      "category": "Marketing/Sales",
+      "type": "Business",
+      "keywords": ["instantly"]
+    },
+    "APOLLO": {
+      "category": "Marketing/Sales",
+      "type": "Business",
+      "keywords": ["apollo"]
+    },
+    "AI_ADVANTAGE": {
+      "category": "Education",
+      "type": "Personal",
+      "keywords": ["ai advantage", "ai advan"]
+    },
+    "SPOTIFY": {
+      "category": "Entertainment",
+      "type": "Personal",
+      "keywords": ["spotify"]
+    },
+    "AWO_SENIOREN": {
+      "category": "Salary",
+      "type": "Income",
+      "keywords": ["awo senioren", "awo pflege"]
+    },
+    "PERSONAL_TRANSFER": {
+      "category": "Personal Transfer",
+      "type": "Personal",
+      "keywords": ["le tran doan", "doan minh"]
+    },
+    "BANK_FEES": {
+      "category": "Banking",
+      "type": "Personal",
+      "keywords": ["kontoführung", "kontofuhrung"]
+    },
+    "AMAZON": {
+      "category": "Shopping",
+      "type": "Personal",
+      "keywords": ["amazon", "amzn"]
+    },
+    "STEAM_GAMES": {
+      "category": "Entertainment",
+      "type": "Personal",
+      "keywords": ["steamgam"]
+    },
+    "REWE": {
+      "category": "Groceries",
+      "type": "Personal",
+      "keywords": ["rewe"]
+    },
+    "EDEKA": {
+      "category": "Groceries",
+      "type": "Personal",
+      "keywords": ["edeka"]
+    }
+  }
+}

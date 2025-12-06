@@ -1,0 +1,37 @@
+gitignore# Bank statements and output files (NEVER commit these)
+data/input/*.pdf
+data/output/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+test_pdf_text.py
+*.log
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
